@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+model/*.joblib
+model/training_metrics.json
+database/*.db
+dataset/*.csv
